@@ -1,0 +1,10 @@
+:root { --estilo-ok: 1; }
+body { font-family: Arial, sans-serif; max-width: 760px; margin: 30px auto; padding: 0 16px; background: #f5f7fa; color: #222; }
+h1 { color: #0275D8; }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+code { background: #eee; padding: 1px 5px; border-radius: 3px; }
+.ok { color: #1a7f37; font-weight: bold; }
+.erro { color: #cf222e; font-weight: bold; }
+#resumo { font-size: 1.2em; margin: 16px 0; padding: 12px; border-radius: 6px; background: #fff; border: 2px solid #ccc; }
+.fotos img { width: 31%; margin-right: 1%; border: 2px solid #ccc; }
